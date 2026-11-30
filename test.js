@@ -17,3 +17,12 @@ function prosesAntrian(items) {
     console.log(items[i].nama);
   }
 }
+function fn(a, b, c) {
+  let x = 0;
+  let temp = a + b;
+  if (c == true) {
+    return a + b;
+  } else {
+    return a + b;
+  }
+}
